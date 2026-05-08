@@ -9,7 +9,7 @@
 locale                   : "hk-CN"
 title                    : "Haolin Yang"
 title_separator          : "-"
-name                     : &name "Jipeng ZHANG"
+name                     : &name "Haolin Yang"
 description              : &description "Undergraduate student at Hong Kong University of Science and Technology"
 url                      : https://YangHaolin0526.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -81,13 +81,13 @@ analytics:
 # Site Author
 author:
   name             : "Haolin Yang"
-  avatar           : #""
+  avatar           : "Yang_haolin.jpeg"
   bio              : "Undergraduate student at HKUST"
   location         : "Clear Water Bay, Hong Kong SAR"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=apnTjZIAAAAJ&hl=zh-CN"
-  email            : "阳皓霖926@gmail.com"
+  email            : "yanghaolin1926@gmail.com"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
@@ -176,13 +176,13 @@ kramdown:
 # Collections
 collections:
   posts:
-    output: true
+    output: false
     permalink: /:collection/:path/
   teaching:
     output: true
     permalink: /:collection/:path/
   publications:
-    output: true
+    output: false
     permalink: /:collection/:path/
   portfolio:
     output: true
