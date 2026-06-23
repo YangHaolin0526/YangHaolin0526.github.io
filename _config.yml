@@ -10,7 +10,7 @@ locale                   : "hk-CN"
 title                    : "Haolin Yang"
 title_separator          : "-"
 name                     : &name "Haolin Yang"
-description              : &description "Undergraduate student at Hong Kong University of Science and Technology"
+description              : &description "Ph.D. student at Hong Kong University of Science and Technology"
 url                      : https://YangHaolin0526.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "YangHaolin0526/YangHaolin0526.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Haolin Yang"
   avatar           : "Yang_haolin.jpeg"
-  bio              : "Undergraduate student at HKUST"
+  bio              : "Ph.D. student at HKUST"
   location         : "Clear Water Bay, Hong Kong SAR"
   employer         :
   pubmed           : 
