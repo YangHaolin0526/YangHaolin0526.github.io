@@ -37,26 +37,39 @@ Education
 
 Selected Publications & Preprints
 ======
+(\* indicates equal contribution)
+
 * **HarnessSQL: Harness-Native Training for SQL Agents in Realistic Database Environments**  
-  **Haolin Yang**, et al.  
-  *ICLR on submission (First Author)*
+  **Haolin Yang**, Jipeng Zhang, Zhiqiang Qian, Jian Xie, Shuaishuai Gong, Yike Guo, Sirui Han  
+  *arXiv preprint (Under review at ICLR)*  
+  [[arXiv](https://arxiv.org/abs/2610.12274)] [[PDF](https://arxiv.org/pdf/2610.12274)] [[Code](https://github.com/YangHaolin0526/HarnessSQL)]
 
 * **EvoQuantLab: Training-Free Dual-Loop Evolution for Auditable Quantitative Research**  
-  **Haolin Yang**, et al.  
-  *ICLR on submission (First Author)*
+  **Haolin Yang**, Zhiqiang Qian, Chutian Chen, Jipeng Zhang, Zhenghao Zhu, Tangjia Deng, Jian Xie, Shuaishuai Gong, Yike Guo, Sirui Han  
+  *arXiv preprint (Under review at ICLR)*  
+  [[arXiv](https://arxiv.org/abs/2610.17130)] [[PDF](https://arxiv.org/pdf/2610.17130)]
 
 * **MARS-SQL: A Multi-agent Reinforcement Learning Framework for Text-to-SQL**  
-  **Haolin Yang**, et al.  
-  *International Conference on Machine Learning (ICML 2026, First Author)*
+  **Haolin Yang**, Jipeng Zhang, Zhitao He, Alexander Zhou, Yi R. Fung  
+  *International Conference on Machine Learning (ICML 2026)*  
+  [[arXiv](https://arxiv.org/abs/2511.01008)] [[PDF](https://arxiv.org/pdf/2511.01008)] [[Code](https://github.com/YangHaolin0526/MARS-SQL)]
 
 * **ClinTutor-R1: Advancing Scalable and Robust One-to-Many Alignment in Clinical Socratic Education**  
-  *International Conference on Machine Learning (ICML 2026 Spotlight, Second Author)*
+  Zhitao He, **Haolin Yang**, Zeyu Qin, Yi R. Fung  
+  *International Conference on Machine Learning (ICML 2026, **Spotlight**)*  
+  [[arXiv](https://arxiv.org/abs/2512.05671)] [[PDF](https://arxiv.org/pdf/2512.05671)]
 
 * **On Stable Long-Form Generation: Benchmarking and Mitigating Length Volatility**  
-  *International Conference on Machine Learning (ICML 2026, Co-first Author)*
+  Zhitao He\*, **Haolin Yang**\*, Rui Min, Zeyu Qin, Yi R. (May) Fung  
+  *International Conference on Machine Learning (ICML 2026)*
 
 * **ExeSQL: Execution-Driven Multi-Dialect Text-to-SQL Generation**  
-  *Findings of EMNLP 2025 (Co-first Author)* [[Paper](https://aclanthology.org/2025.findings-emnlp.1320/)]
+  *(Self-Taught Text-to-SQL Models with Execution-Driven Bootstrapping for SQL Dialects)*  
+  Jipeng Zhang\*, **Haolin Yang**\*, Kehao Miao, Ruiyuan Zhang, Renjie Pi, Jiahui Gao, Xiaofang Zhou  
+  *Findings of the Association for Computational Linguistics: EMNLP 2025*  
+  [[Paper](https://aclanthology.org/2025.findings-emnlp.1320/)] [[PDF](https://aclanthology.org/2025.findings-emnlp.1320.pdf)] [[Code](https://github.com/YangHaolin0526/exesql)]
 
 * **Does Synthetic Layered Design Data Benefit Layered Design Decomposition?**  
-  *CVPR on submission (Co-first Author)*
+  Kam Man Wu\*, **Haolin Yang**\*, Qingyu Chen, Yihu Tang, Jingye Chen, Qifeng Chen  
+  *arXiv preprint (Under review at CVPR)*  
+  [[arXiv](https://arxiv.org/abs/2605.15167)] [[Project Page](https://yanghaolin0526.github.io/SynLayers/)] [[Code](https://github.com/YangHaolin0526/SynLayers)]
