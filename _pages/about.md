@@ -8,16 +8,16 @@ redirect_from:
   - /about.html
 ---
 
-I am **Haolin Yang (阳皓霖)**, an incoming Ph.D. student in the **Individualized Interdisciplinary Program (IIP)** at [The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/), supervised by [Prof. Yike Guo](https://cse.hkust.edu.hk/admin/people/faculty/profile/yikeguo) and Prof. Sirui Han. Previously, I obtained my B.Sc. in Data Science and Technology from HKUST in 2026.
+I am **Haolin Yang (阳皓霖)**, a first-year Ph.D. student in the **Individualized Interdisciplinary Program (IIP)** at [The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/), supervised by [Prof. Yike Guo](https://cse.hkust.edu.hk/admin/people/faculty/profile/yikeguo) and Prof. Sirui Han. Previously, I obtained my B.Sc. in Data Science and Technology from HKUST in 2026.
 
 My research interests lie in **Natural Language Processing (NLP)**, **Multi-Agent Systems**, and **Reinforcement Learning / Post-Training**. Currently, I focus on:
 1. **Interactive Agents & Environments**: Constructing execution-grounded agents (e.g., Text-to-SQL, automated quantitative research) with sandbox verification, multi-turn interaction, and environment-grounded RL/SFT.
 2. **Post-Training & Alignment**: Exploring effective reinforcement learning (e.g., DAPO, DPO) and distillation paradigms to build specialized, reliable model experts.
-3. **Foundation Model Evaluation & Generation**: Benchmarking and mitigating length volatility in long-form generation, as well as controllable multi-layer image decomposition.
+3. **Scalable Agentic Tasks & Data**: Developing scalable agentic tasks, interactive environments, and high-quality synthetic data pipelines.
 
 News
 ======
-* **[09/2026]** Excited to begin my Ph.D. study in the Individualized Interdisciplinary Program (IIP) at HKUST!
+* **[09/2026]** Started my Ph.D. study in the Individualized Interdisciplinary Program (IIP) at HKUST!
 * **[05/2026]** Three papers accepted to **ICML 2026**: *MARS-SQL* (First Author), *ClinTutor-R1* (Spotlight, Second Author), and *On Stable Long-Form Generation* (Co-first Author)!
 
 Education
