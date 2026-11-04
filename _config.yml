@@ -6,12 +6,12 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-locale                   : "hk-CN"
-title                    : "Haolin Yang"
+locale                   : "en-US"
+title                    : "Haolin Yang (阳皓霖)"
 title_separator          : "-"
-name                     : &name "Haolin Yang"
-description              : &description "Ph.D. student at Hong Kong University of Science and Technology"
-url                      : https://YangHaolin0526.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+name                     : &name "Haolin Yang (阳皓霖)"
+description              : &description "Personal homepage of Haolin Yang (阳皓霖), Ph.D. student in the Individualized Interdisciplinary Program (IIP) at HKUST."
+url                      : https://yanghaolin0526.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "YangHaolin0526/YangHaolin0526.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
@@ -80,14 +80,14 @@ analytics:
 
 # Site Author
 author:
-  name             : "Haolin Yang"
+  name             : "Haolin Yang (阳皓霖)"
   avatar           : "Yang_haolin.jpeg"
-  bio              : "Ph.D. student at HKUST"
+  bio              : "Ph.D. student in IIP, HKUST"
   location         : "Clear Water Bay, Hong Kong SAR"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=apnTjZIAAAAJ&hl=zh-CN"
-  email            : "yanghaolin1926@gmail.com"
+  email            : "hyangby@connect.ust.hk"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
@@ -102,14 +102,14 @@ author:
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         :
+  linkedin         : "haolin-yang-b96759297"
   orcid            : 
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : ""
+  twitter          :
   vine             :
   weibo            :
   xing             :
