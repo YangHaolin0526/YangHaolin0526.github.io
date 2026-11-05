@@ -52,16 +52,17 @@ Selected Publications & Preprints
 * **MARS-SQL: A Multi-agent Reinforcement Learning Framework for Text-to-SQL**  
   **Haolin Yang**, Jipeng Zhang, Zhitao He, Alexander Zhou, Yi R. Fung  
   *International Conference on Machine Learning (ICML 2026)*  
-  [[arXiv](https://arxiv.org/abs/2511.01008)] [[PDF](https://arxiv.org/pdf/2511.01008)] [[Code](https://github.com/YangHaolin0526/MARS-SQL)]
+  [[PMLR](https://proceedings.mlr.press/v306/yang26ag.html)] [[arXiv](https://arxiv.org/abs/2511.01008)] [[PDF](https://arxiv.org/pdf/2511.01008)] [[Code](https://github.com/YangHaolin0526/MARS-SQL)]
 
 * **ClinTutor-R1: Advancing Scalable and Robust One-to-Many Alignment in Clinical Socratic Education**  
   Zhitao He, **Haolin Yang**, Zeyu Qin, Yi R. Fung  
   *International Conference on Machine Learning (ICML 2026, **Spotlight**)*  
-  [[arXiv](https://arxiv.org/abs/2512.05671)] [[PDF](https://arxiv.org/pdf/2512.05671)]
+  [[PMLR](https://proceedings.mlr.press/v306/he26as.html)] [[arXiv](https://arxiv.org/abs/2512.05671)] [[PDF](https://arxiv.org/pdf/2512.05671)] [[Code](https://github.com/Zhitao-He/ClinTutor-R1)]
 
 * **On Stable Long-Form Generation: Benchmarking and Mitigating Length Volatility**  
   Zhitao He\*, **Haolin Yang**\*, Rui Min, Zeyu Qin, Yi R. (May) Fung  
-  *International Conference on Machine Learning (ICML 2026)*
+  *International Conference on Machine Learning (ICML 2026)*  
+  [[PMLR](https://proceedings.mlr.press/v306/he26ar.html)] [[arXiv](https://arxiv.org/abs/2605.01357)] [[PDF](https://arxiv.org/pdf/2605.01357)] [[Code](https://github.com/YangHaolin0526/VOLTBench)]
 
 * **ExeSQL: Execution-Driven Multi-Dialect Text-to-SQL Generation**  
   *(Self-Taught Text-to-SQL Models with Execution-Driven Bootstrapping for SQL Dialects)*  
