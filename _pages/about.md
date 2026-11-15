@@ -10,6 +10,8 @@ redirect_from:
 
 I am **Haolin Yang (阳皓霖)**, a first-year Ph.D. student in the **Individualized Interdisciplinary Program (IIP)** at [The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/), supervised by [Prof. Yike Guo](https://cse.hkust.edu.hk/admin/people/faculty/profile/yikeguo) and Prof. Sirui Han. Previously, I obtained my B.Sc. in Data Science and Technology from HKUST in 2026.
 
+[[CV (PDF)](/files/Haolin_CV.pdf)] [[Google Scholar](https://scholar.google.com/citations?user=apnTjZIAAAAJ&hl=zh-CN)] [[GitHub](https://github.com/YangHaolin0526)] [[LinkedIn](https://linkedin.com/in/haolin-yang-b96759297)]
+
 My research interests lie in **Natural Language Processing (NLP)**, **Multi-Agent Systems**, and **Reinforcement Learning / Post-Training**. Currently, I focus on:
 1. **Interactive Agents & Environments**: Constructing execution-grounded agents (e.g., Text-to-SQL, automated quantitative research) with sandbox verification, multi-turn interaction, and environment-grounded RL/SFT.
 2. **Post-Training & Alignment**: Exploring effective reinforcement learning (e.g., DAPO, DPO) and distillation paradigms to build specialized, reliable model experts.
