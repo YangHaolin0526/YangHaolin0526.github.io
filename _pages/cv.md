@@ -45,14 +45,14 @@ Research Experiences
 ### Direction 1: Multi-Agent Systems & NLP for Database/Finance/Education
 
 * **HarnessSQL: Harness-Native Training for SQL Agents in Realistic Database Environments**  
-  *ICLR on submission (First Author)* (*Jun. 2026 – Sep. 2026*)  
+  *International Conference on Learning Representations (ICLR 2027, First Author)* (*May 2026 – Sep. 2026*)  
   *HKUST · Supervisors: Prof. Yike Guo, Prof. Sirui Han*  
   * Proposed **HarnessSQL**, a harness-native post-training framework that bridges the train-deploy mismatch by preserving stateful, multi-turn database interaction throughout both SFT and RL.
   * Built isolated execution sandboxes with hidden execution oracles; collected verified teacher trajectories directly inside target SQL harnesses for full-sequence SFT, followed by execution-reward RL (DAPO).
   * Significantly boosted execution accuracy on Spider 2.0-SQLite (**15.5% $\rightarrow$ 45.2%** on Qwen3-8B and **22.2% $\rightarrow$ 54.8%** on Qwen3-14B), demonstrating robust OOD generalization on BIRD-Interact and LiveSQLBench.
 
 * **EvoQuantLab: Training-Free Dual-Loop Evolution for Auditable Quantitative Research**  
-  *ICLR on submission (First Author)* (*May 2026 – Sep. 2026*)  
+  *ACL on submission (First Author)* (*Jun. 2026 – Sep. 2026*)  
   *HKUST · Supervisors: Prof. Yike Guo, Prof. Sirui Han*  
   * Proposed **EvoQuantLab**, a training-free, dual-loop self-evolving framework for automated alpha factor discovery, addressing token inefficiency and severe backtest overfitting in LLM agent workflows.
   * Designed an inner Genetic-Programming (GP) loop to evolve typed factor expressions under structural constraints, coupled with an outer diagnosis loop that audits cross-cycle evidence to drive protocol-level evolution.

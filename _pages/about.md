@@ -19,6 +19,7 @@ My research interests lie in **Natural Language Processing (NLP)**, **Multi-Agen
 
 News
 ======
+* **[12/2026]** One paper accepted to **ICLR 2027**: *HarnessSQL* (First Author)!
 * **[09/2026]** Started my Ph.D. study in the Individualized Interdisciplinary Program (IIP) at HKUST!
 * **[05/2026]** Three papers accepted to **ICML 2026**: *MARS-SQL* (First Author), *ClinTutor-R1* (Spotlight, Second Author), and *On Stable Long-Form Generation* (Co-first Author)!
 
@@ -43,12 +44,12 @@ Selected Publications & Preprints
 
 * **HarnessSQL: Harness-Native Training for SQL Agents in Realistic Database Environments**  
   **Haolin Yang**, Jipeng Zhang, Zhiqiang Qian, Jian Xie, Shuaishuai Gong, Yike Guo, Sirui Han  
-  *arXiv preprint (Under review at ICLR)*  
+  *International Conference on Learning Representations (ICLR 2027)*  
   [[arXiv](https://arxiv.org/abs/2610.12274)] [[PDF](https://arxiv.org/pdf/2610.12274)] [[Code](https://github.com/YangHaolin0526/HarnessSQL)]
 
 * **EvoQuantLab: Training-Free Dual-Loop Evolution for Auditable Quantitative Research**  
   **Haolin Yang**, Zhiqiang Qian, Chutian Chen, Jipeng Zhang, Zhenghao Zhu, Tangjia Deng, Jian Xie, Shuaishuai Gong, Yike Guo, Sirui Han  
-  *arXiv preprint (Under review at ICLR)*  
+  *arXiv preprint (ACL on submission)*  
   [[arXiv](https://arxiv.org/abs/2610.17130)] [[PDF](https://arxiv.org/pdf/2610.17130)]
 
 * **MARS-SQL: A Multi-agent Reinforcement Learning Framework for Text-to-SQL**  
